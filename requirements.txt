@@ -1,0 +1,6 @@
+# Minimal requirements for the Streamlit SVM app
+streamlit
+scikit-learn
+# Optional (installed automatically as dependencies, but include if you want explicit pins):
+# numpy
+# scipy
